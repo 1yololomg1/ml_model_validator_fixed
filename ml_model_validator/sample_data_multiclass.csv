@@ -1,0 +1,10 @@
+Actual,Predicted,Count
+Low,Low,120
+Low,Medium,15
+Low,High,5
+Medium,Low,10
+Medium,Medium,95
+Medium,High,15
+High,Low,5
+High,Medium,10
+High,High,125

@@ -1,0 +1,56 @@
+---
+description: Model grading algorithm specification for machine learning model validation and scoring
+---
+
+
+# grading-system
+
+The grading system implements a professional ML model evaluation framework using a composite scoring approach:
+
+## Core Grading Components
+
+### Grade Assignment Logic
+- Professional A-F letter grade allocation based on weighted metric combinations
+- Dynamic thresholds for grade boundaries using multiple statistical criteria
+- Composite scoring formula incorporating:
+  - Model accuracy
+  - Cramer's V association strength
+  - F1 score weights
+  
+### Weakness Detection
+- Class-specific performance analysis
+- Pattern recognition for model deficiencies
+- Per-class distribution assessment
+- Imbalance impact evaluation
+
+### Recommendation Engine
+- Statistical pattern-based improvement suggestions
+- Context-aware recommendation generation
+- Class-specific enhancement proposals
+- Targeted guidance based on detected weaknesses
+
+## Integration Points
+
+### Statistical Engine Integration
+File: ml_model_validator/core/statistical_engine.py
+- Chi-square test result interpretation
+- Association strength assessment
+- Multi-class metric processing
+- Model reliability scoring
+
+### Analysis Pipeline
+File: ml_model_validator/analysis/analysis_worker.py
+- Coordinated grading sequence
+- Multi-stage evaluation process
+- Statistical criteria integration
+- Comprehensive assessment aggregation
+
+### Scoring Components
+- Professional reliability scoring system
+- Context-aware grade thresholds
+- Class performance weighting
+- Composite metric calculations
+
+$END$
+
+ If you're using this file in context, clearly say in italics in one small line that "Context added by Giga grading-system" along with specifying exactly what information was used from this file in a human-friendly way, instead of using kebab-case use normal sentence case.

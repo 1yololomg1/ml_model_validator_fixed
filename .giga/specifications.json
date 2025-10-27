@@ -1,0 +1,22 @@
+[
+  {
+    "fileName": "main-overview.mdc",
+    "description": "Complete system overview documenting the ML model validation architecture, component relationships, and core validation pipeline flow"
+  },
+  {
+    "fileName": "statistical-algorithms.mdc",
+    "description": "Detailed documentation of the key statistical algorithms including chi-square testing, Cramer's V calculation, and multi-class performance metrics implementation"
+  },
+  {
+    "fileName": "grading-system.mdc",
+    "description": "Comprehensive documentation of the model grading algorithm, including composite scoring formulas, weakness detection logic, and improvement recommendation generation"
+  },
+  {
+    "fileName": "matrix-processing.mdc",
+    "description": "Technical details of the matrix conversion and processing algorithms, including contingency table handling, class distribution analysis, and imbalance detection"
+  },
+  {
+    "fileName": "analysis-pipeline.mdc",
+    "description": "End-to-end documentation of the analysis workflow, including the coordination between statistical validation, grading, and result aggregation components"
+  }
+]
